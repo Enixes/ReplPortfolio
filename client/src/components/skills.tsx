@@ -12,7 +12,12 @@ export default function Skills() {
     {
       icon: Code,
       title: "Programming",
-      skills: ["Java", "Python", "C++", "C#"],
+      skills: [
+        { name: "Java", level: "Expert" },
+        { name: "Python", level: "Expert" },
+        { name: "C++", level: "Advanced" },
+        { name: "C#", level: "Proficient" }
+      ],
       color: "text-primary",
       ref: skill1Ref,
       delay: "0s"
@@ -20,7 +25,12 @@ export default function Skills() {
     {
       icon: Settings,
       title: "Frameworks",
-      skills: ["Django", "Hibernate", "Grafana", "Prometheus"],
+      skills: [
+        { name: "Django", level: "Proficient" },
+        { name: "Hibernate", level: "Proficient" },
+        { name: "Grafana", level: "Proficient" },
+        { name: "Prometheus", level: "Proficient" }
+      ],
       color: "text-secondary",
       ref: skill2Ref,
       delay: "0.2s"
@@ -28,7 +38,12 @@ export default function Skills() {
     {
       icon: Database,
       title: "Data Engineering",
-      skills: ["SQL Optimization", "Data Orchestration", "Async Programming", "Performance Tuning"],
+      skills: [
+        { name: "SQL Optimization", level: "Proficient" },
+        { name: "Data Orchestration", level: "Proficient" },
+        { name: "Async Programming", level: "Proficient" },
+        { name: "Performance Tuning", level: "Proficient" }
+      ],
       color: "text-primary",
       ref: skill3Ref,
       delay: "0.4s"
@@ -36,7 +51,12 @@ export default function Skills() {
     {
       icon: Cloud,
       title: "Cloud & DevOps",
-      skills: ["AWS", "Cloud Deployment", "Unix", "API Development"],
+      skills: [
+        { name: "AWS", level: "Advanced" },
+        { name: "Cloud Deployment", level: "Advanced" },
+        { name: "Unix", level: "Advanced" },
+        { name: "API Development", level: "Advanced" }
+      ],
       color: "text-secondary",
       ref: skill4Ref,
       delay: "0.6s"
@@ -69,10 +89,30 @@ export default function Skills() {
               >
                 <Icon className={`w-10 h-10 ${skill.color} mx-auto mb-4`} />
                 <h3 className="text-xl font-semibold mb-4">{skill.title}</h3>
-                <div className="space-y-2 text-sm text-muted-foreground">
-                  {skill.skills.map((skillItem) => (
-                    <div key={skillItem}>{skillItem}</div>
-                  ))}
+                <div className="space-y-3 text-sm">
+                  {skill.skills.map((skillItem) => {
+                    const getBadgeStyle = (level: string) => {
+                      switch (level) {
+                        case 'Expert':
+                          return 'bg-green-500/20 text-green-400 border-green-500/30';
+                        case 'Advanced':
+                          return 'bg-blue-500/20 text-blue-400 border-blue-500/30';
+                        case 'Proficient':
+                          return 'bg-yellow-500/20 text-yellow-400 border-yellow-500/30';
+                        default:
+                          return 'bg-gray-500/20 text-gray-400 border-gray-500/30';
+                      }
+                    };
+                    
+                    return (
+                      <div key={skillItem.name} className="flex items-center justify-between">
+                        <span className="text-foreground">{skillItem.name}</span>
+                        <span className={`px-2 py-1 rounded-full text-xs font-medium border ${getBadgeStyle(skillItem.level)}`}>
+                          {skillItem.level}
+                        </span>
+                      </div>
+                    );
+                  })}
                 </div>
               </div>
             );
