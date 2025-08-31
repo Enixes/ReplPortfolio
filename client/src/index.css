@@ -140,6 +140,28 @@
   background: rgba(10, 14, 26, 0.8);
 }
 
+@keyframes highlight-glow {
+  0%, 100% { 
+    color: hsl(210, 40%, 98%);
+    text-shadow: none;
+  }
+  50% { 
+    color: hsl(217, 91%, 60%);
+    text-shadow: 0 0 20px hsl(217, 91%, 60%, 0.6), 0 0 40px hsl(217, 91%, 60%, 0.4);
+  }
+}
+
+@keyframes pulse-scale {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+.specialization-highlight {
+  animation: highlight-glow 3s ease-in-out infinite, pulse-scale 3s ease-in-out infinite;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
 @layer base {
   * {
     @apply border-border;
