@@ -61,8 +61,8 @@ export default function Projects() {
             data-testid="lung-prediction-project"
           >
             <img 
-              src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
-              alt="Medical X-ray and lung health" 
+              src="https://images.unsplash.com/photo-1584515933487-779824d29309?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=400" 
+              alt="Medical stethoscope and healthcare" 
               className="w-full h-64 object-cover group-hover:scale-110 transition-transform duration-500"
             />
             <div className="p-8">
