@@ -61,7 +61,7 @@ export default function Hero() {
         
         <div className="mb-8">
           <p className="text-lg text-primary/80 italic font-medium">
-            <span className="specialization-highlight">"I turn slow systems into speed demons and create new systems that fly."</span>
+            <span className="specialization-highlight">I turn slow systems into speed demons and create new systems that fly.</span>
           </p>
         </div>
         
