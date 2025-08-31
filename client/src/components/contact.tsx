@@ -1,5 +1,5 @@
 import { useScrollReveal } from "@/hooks/use-scroll-reveal";
-import { Mail, Phone, MapPin, Send } from "lucide-react";
+import { Mail, MapPin, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -55,11 +55,6 @@ export default function Contact() {
               <p className="text-muted-foreground">itsasusingh@gmail.com</p>
             </div>
             
-            <div className="glass-card p-6 rounded-xl text-center hover:scale-105 transition-transform duration-300" data-testid="phone-contact">
-              <Phone className="w-8 h-8 text-secondary mx-auto mb-4" />
-              <h3 className="font-semibold mb-2">Phone</h3>
-              <p className="text-muted-foreground">+91-9910521365</p>
-            </div>
             
             <div className="glass-card p-6 rounded-xl text-center hover:scale-105 transition-transform duration-300" data-testid="location-contact">
               <MapPin className="w-8 h-8 text-primary mx-auto mb-4" />
