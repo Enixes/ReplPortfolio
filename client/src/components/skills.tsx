@@ -105,9 +105,9 @@ export default function Skills() {
                     };
                     
                     return (
-                      <div key={skillItem.name} className="flex items-center justify-between">
-                        <span className="text-foreground">{skillItem.name}</span>
-                        <span className={`px-2 py-1 rounded-full text-xs font-medium border ${getBadgeStyle(skillItem.level)}`}>
+                      <div key={skillItem.name} className="flex items-center justify-between gap-2">
+                        <span className="text-foreground flex-1 text-left">{skillItem.name}</span>
+                        <span className={`px-2 py-1 rounded-full text-xs font-medium border flex-shrink-0 ${getBadgeStyle(skillItem.level)}`}>
                           {skillItem.level}
                         </span>
                       </div>
