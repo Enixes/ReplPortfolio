@@ -66,7 +66,7 @@ export default function Hero() {
         </div>
         
         <p 
-          className="text-lg md:text-xl text-muted-foreground mb-12 max-w-3xl mx-auto animate-fade-in" 
+          className="text-lg md:text-xl text-muted-foreground mb-8 max-w-3xl mx-auto animate-fade-in" 
           style={{ animationDelay: "3s" }}
           data-testid="hero-description"
         >
@@ -74,6 +74,21 @@ export default function Hero() {
           I specialize in making a difference through performance optimization. 
           Proven track record of achieving 20x performance improvements and 90% downtime reduction.
         </p>
+        
+        <div 
+          className="flex flex-wrap justify-center gap-3 mb-12 max-w-4xl mx-auto animate-fade-in"
+          style={{ animationDelay: "3.5s" }}
+          data-testid="hero-skills"
+        >
+          <span className="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-medium hover:bg-primary/30 transition-colors">Java</span>
+          <span className="bg-secondary/20 text-secondary px-4 py-2 rounded-full text-sm font-medium hover:bg-secondary/30 transition-colors">Python</span>
+          <span className="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-medium hover:bg-primary/30 transition-colors">C++</span>
+          <span className="bg-secondary/20 text-secondary px-4 py-2 rounded-full text-sm font-medium hover:bg-secondary/30 transition-colors">AWS</span>
+          <span className="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-medium hover:bg-primary/30 transition-colors">SQL Optimization</span>
+          <span className="bg-secondary/20 text-secondary px-4 py-2 rounded-full text-sm font-medium hover:bg-secondary/30 transition-colors">Multi-threading</span>
+          <span className="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-medium hover:bg-primary/30 transition-colors">Performance Tuning</span>
+          <span className="bg-secondary/20 text-secondary px-4 py-2 rounded-full text-sm font-medium hover:bg-secondary/30 transition-colors">Data Orchestration</span>
+        </div>
         
         <div 
           className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in" 
