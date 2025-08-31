@@ -33,10 +33,9 @@ export default function About() {
             </h3>
             <p className="text-lg text-muted-foreground mb-8 leading-relaxed" data-testid="about-description">
               With over 5 years of experience at ION Group, I specialize in designing and developing 
-              real-time back-office trading systems. I specialize in making a difference - I make 
-              existing systems fast and new systems blazingly fast. My expertise lies in backend 
-              architecture, multi-threading optimizations, and data orchestration strategies that 
-              deliver exceptional performance improvements.
+              real-time back-office trading systems. My expertise lies in backend architecture, 
+              multi-threading optimizations, and data orchestration strategies that deliver 
+              exceptional performance improvements.
             </p>
             
             <div className="grid grid-cols-2 gap-6 mb-8">

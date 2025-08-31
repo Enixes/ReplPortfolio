@@ -64,6 +64,7 @@ export default function Hero() {
           style={{ animationDelay: "3s" }}
           data-testid="hero-description"
         >
+          I specialize in making a difference - I make existing systems fast and new systems blazingly fast. 
           5+ years of experience designing scalable backend systems and optimizing data processes. 
           Proven track record of achieving 20x performance improvements and 90% downtime reduction.
         </p>
