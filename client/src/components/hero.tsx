@@ -97,6 +97,8 @@ export default function Hero() {
         >
           <a 
             href="https://linkedin.com/in/asusingh" 
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-muted-foreground hover:text-primary transition-colors text-2xl"
             data-testid="linkedin-link"
           >
@@ -106,6 +108,8 @@ export default function Hero() {
           </a>
           <a 
             href="https://github.com/Enixes" 
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-muted-foreground hover:text-primary transition-colors text-2xl"
             data-testid="github-link"
           >
