@@ -53,10 +53,16 @@ export default function Hero() {
           Hi, I'm <span className="gradient-text">Asu Singh</span>
         </h1>
         
-        <div className="text-xl md:text-2xl text-muted-foreground mb-8 h-8">
+        <div className="text-xl md:text-2xl text-muted-foreground mb-4 h-8">
           <span className="typing-animation" data-testid="typing-text">
             {displayText}
           </span>
+        </div>
+        
+        <div className="mb-8">
+          <p className="text-lg text-primary/80 italic font-medium">
+            <span className="specialization-highlight">"I turn slow systems into speed demons and create new systems that fly."</span>
+          </p>
         </div>
         
         <p 
@@ -65,7 +71,7 @@ export default function Hero() {
           data-testid="hero-description"
         >
           5+ years of experience designing scalable backend systems and optimizing data processes. 
-          I specialize in making a difference - <span className="specialization-highlight">I turn slow systems into speed demons and create new systems that fly.</span>{" "}
+          I specialize in making a difference through performance optimization. 
           Proven track record of achieving 20x performance improvements and 90% downtime reduction.
         </p>
         
