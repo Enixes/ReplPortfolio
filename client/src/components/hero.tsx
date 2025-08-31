@@ -83,11 +83,6 @@ export default function Hero() {
           <span className="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-medium hover:bg-primary/30 transition-colors">Java</span>
           <span className="bg-secondary/20 text-secondary px-4 py-2 rounded-full text-sm font-medium hover:bg-secondary/30 transition-colors">Python</span>
           <span className="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-medium hover:bg-primary/30 transition-colors">C++</span>
-          <span className="bg-secondary/20 text-secondary px-4 py-2 rounded-full text-sm font-medium hover:bg-secondary/30 transition-colors">AWS</span>
-          <span className="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-medium hover:bg-primary/30 transition-colors">SQL Optimization</span>
-          <span className="bg-secondary/20 text-secondary px-4 py-2 rounded-full text-sm font-medium hover:bg-secondary/30 transition-colors">Multi-threading</span>
-          <span className="bg-primary/20 text-primary px-4 py-2 rounded-full text-sm font-medium hover:bg-primary/30 transition-colors">Performance Tuning</span>
-          <span className="bg-secondary/20 text-secondary px-4 py-2 rounded-full text-sm font-medium hover:bg-secondary/30 transition-colors">Data Orchestration</span>
         </div>
         
         <div 
