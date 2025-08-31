@@ -29,11 +29,11 @@ export default function Contact() {
     
     try {
       const templateParams = {
-        from_name: formData.name,
-        from_email: formData.email,
+        name: formData.name,
+        email: formData.email,
         subject: formData.subject,
         message: formData.message,
-        to_email: 'itsasusingh@gmail.com'
+        reply_to: formData.email
       };
 
       await emailjs.send(
