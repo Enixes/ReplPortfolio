@@ -86,7 +86,7 @@ export default function Hero() {
         </div>
         
         <div 
-          className="flex flex-col sm:flex-row gap-4 justify-center items-center animate-fade-in" 
+          className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16 animate-fade-in" 
           style={{ animationDelay: "4s" }}
         >
           <Button 
