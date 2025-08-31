@@ -59,8 +59,11 @@ export default function Skills() {
             return (
               <div
                 key={skill.title}
-                className="glass-card p-6 rounded-xl text-center hover:scale-105 transition-transform duration-300 scroll-reveal animate-float"
-                style={{ animationDelay: skill.delay }}
+                className="glass-card p-6 rounded-xl text-center hover:scale-105 transition-all duration-300 scroll-reveal"
+                style={{ 
+                  animationDelay: skill.delay,
+                  animation: 'subtle-glow 4s ease-in-out infinite'
+                }}
                 ref={skill.ref}
                 data-testid={`skill-card-${index}`}
               >
