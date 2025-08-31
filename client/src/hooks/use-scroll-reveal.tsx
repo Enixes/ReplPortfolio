@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 
 export function useScrollReveal() {
-  const elementRef = useRef<HTMLElement>(null);
+  const elementRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const element = elementRef.current;
