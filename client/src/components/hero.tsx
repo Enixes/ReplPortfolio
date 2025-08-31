@@ -65,7 +65,7 @@ export default function Hero() {
           data-testid="hero-description"
         >
           5+ years of experience designing scalable backend systems and optimizing data processes. 
-          I specialize in making a difference - <span className="specialization-highlight">I make existing systems fast and new systems blazingly fast.</span>{" "}
+          I specialize in making a difference - <span className="specialization-highlight">I optimize legacy systems for speed and build new systems that deliver blazing performance.</span>{" "}
           Proven track record of achieving 20x performance improvements and 90% downtime reduction.
         </p>
         
