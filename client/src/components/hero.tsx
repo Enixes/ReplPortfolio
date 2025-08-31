@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import { Download, Mail, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import profileImage from "@assets/1672565727258_1756616098411.jpg";
 
 export default function Hero() {
   const [displayText, setDisplayText] = useState("");
@@ -41,9 +42,9 @@ export default function Hero() {
       <div className="text-center z-10 px-6 max-w-5xl mx-auto">
         <div className="animate-fade-in">
           <img 
-            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=300" 
-            alt="Professional headshot" 
-            className="w-48 h-48 rounded-full mx-auto mb-8 shadow-2xl border-4 border-primary animate-glow"
+            src={profileImage} 
+            alt="Asu Singh - Professional headshot" 
+            className="w-48 h-48 rounded-full mx-auto mb-8 shadow-2xl border-4 border-primary animate-glow object-cover"
             data-testid="profile-image"
           />
         </div>
